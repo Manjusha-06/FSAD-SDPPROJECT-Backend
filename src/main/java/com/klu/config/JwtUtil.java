@@ -15,10 +15,7 @@ import java.util.List;
 @Component
 public class JwtUtil {
 
-    // Must be at least 32 bytes for HS256
     private static final String SECRET = "mysecretkeymysecretkeymysecretkey12";
-
-    // 24 hours
     private static final long EXPIRATION_MS = 1000 * 60 * 60 * 24;
 
     public SecretKey getSignKey() {
